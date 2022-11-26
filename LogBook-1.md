@@ -12,7 +12,7 @@ Git commit updates and changes a user’s local repository on their system where
 The git clone command copies an existing repository into a new directory. https://git-scm.com/docs/git-clone
 Branching is the name given to the changing of sections of code to create branches from the original version. This allows developers to fix bugs or add features by diverging from the master branch, essentially acting as a pointer to a section of changes made. 
 A pull request in git allows a user to request that other developers merge their git changes into their trees. 
-An issue in github is used to track work within a github repository, they can be linked to pull requests and automatically close when a pull request merges. This allows a user to keep track of any issues a work is ongoing in git. 
+An issue in github is used to track work within a github repository, they can be linked to pull requests and automatically close when a pull request merges. This allows a user to keep track of any issues as work is ongoing in git. 
 
 Question 2 (2 marks) – Explain what code “minification” is and why it is useful.
 [INSERT ANSWER HERE]
