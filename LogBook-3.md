@@ -78,7 +78,7 @@ Screenshot your code and working UI where appropriate
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
 
-[INSERT ANSWER HERE]
+The Entity Framework approach reduces time and costs associated with development as it provides pre-written code that does not have to be started from scratch while allowing developers access to database contents without concerning themselves with the actual columns and tables. 
 
 ## Question 6 (6 marks)
 
@@ -89,10 +89,10 @@ Research the following concepts and explain in your own words what they are and 
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
-[INSERT ANSWER HERE]
+The Database first approach creates code from the database in the project which becomes the links between the database and the controller. A Model first allows a designer to create a model of their program, including relationship types, then translate it directly into code. An example of this is producing an ERD diagram on visual studio that the application will use to build code. In a Code first approach the application itself is considered before the database it utilises it is predominantly useful in Domain Driven Design. These three approaches differ in how they begin to tackle developing an application.
 
 ## Question 7 (2 mark): 
 
 Which of the approaches are we using in the ASP.NET tutorials?
 
-[INSERT ANSWER HERE]
+The approach featured in the ASP.NET tutorials is model first as they are provided in the tutorials then the code is based off of them. 
