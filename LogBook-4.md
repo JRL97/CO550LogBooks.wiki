@@ -3,7 +3,7 @@
  
 Research and explain what ASP.NET Scaffolding is and why it is useful
 
-[INSERT ANSWER HERE]
+Scaffolding is a code generation framework for ASP.NET Web applications. It is useful as it reduces the time taken to produce repetitive code across projects that can interact with data models. The reduction is development time will also reduce costs associated with development in the real world. 
 
 ## Task 2 (8 marks) – Showing Related Data
 
@@ -17,7 +17,8 @@ their enrolled course details on the one page/view
 
 ## Question 3 (4 marks) Overposting
 
-Explain what over posting is and how to protect against it.
+Explain what over posting is and how to protect against it.  
+Overposting is an attack that is used to set values on a server that a developer did not anticipate. It occurs when a malicious actor uses their access to a class through an applications proper use to access properties that cannot be accessed by general users, allowing an individual to set values that may compromise the security of an application. There are multiple ways to protect against Overposting or a Mass attack using a base class and allowing classes to inherit properties makes Overposting attacks harder as it uses different models for model binding and for view generation. An alternative form of protection is to use BindAttribute on the action method.
 
 ## Task 4 (20 marks) – Sort and Filter
 
