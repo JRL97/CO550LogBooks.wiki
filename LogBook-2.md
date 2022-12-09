@@ -7,9 +7,14 @@ Create a simple Razor Pages script which lets a user enter their name and email 
 Make sure that your form can only accept a valid email address, and displays a suitable error message if no name
 is entered. 
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*     
+*[[INSERT A LINK TO YOUR GITHUB CODE HERE](https://github.com/JRL97/ExampleBlazorApp/tree/master/ExampleBlazorApp)]*     
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
+![Successful Message Output](https://github.com/JRL97/ContosoRazor/blob/master/Images/LogBook%202%20Example%20Razor%20Page%20with%20message.PNG)  
+
+![No Name Error](https://github.com/JRL97/ContosoRazor/blob/master/Images/LogBook2%20Example%20Razor%20Page%20No%20Name.PNG)  
+
+![Invalid Email](https://github.com/JRL97/ContosoRazor/blob/master/Images/Email%20Error%20Log2.PNG)  
+
 
 
 ## Task 2 (4 marks)
