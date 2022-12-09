@@ -13,9 +13,12 @@ Scaffolding is a code generation framework for ASP.NET Web applications. It is u
 Modify the Student Details page so that it shows the student details together with
 their enrolled course details on the one page/view
 
-[[Contoso Razor](https://github.com/JRL97/ContosoRazor/tree/master/ContosoRazor)] ![Razor Student Enrollment] (https://github.com/JRL97/ContosoRazor/blob/master/Images/Enrollment%20Data%20Displayed%20for%20Students.PNG)
+[[Contoso Razor](https://github.com/JRL97/ContosoRazor/tree/master/ContosoRazor)] 
+![Razor Student Enrollment](https://github.com/JRL97/ContosoRazor/blob/master/Images/Enrollment%20Data%20Displayed%20for%20Students.PNG)
+
   
-[[MVC Contoso](https://github.com/JRL97/MVCContosoUniversity/tree/master/MVCContosoUniversity)] ![MVC Student Enrollment] (https://github.com/JRL97/ContosoRazor/blob/master/Images/Enrolled%20Data%20MVC.PNG)
+[[MVC Contoso](https://github.com/JRL97/MVCContosoUniversity/tree/master/MVCContosoUniversity)] 
+![MVC Student Enrollment](https://github.com/JRL97/ContosoRazor/blob/master/Images/Enrolled%20Data%20MVC.PNG)
 
 ## Question 3 (4 marks) Overposting
 
