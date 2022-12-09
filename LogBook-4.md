@@ -37,10 +37,10 @@ Provide evidence for the following in the form of screenshots:
 -	Student statistics page
 
 [[Contoso Razor](https://github.com/JRL97/ContosoRazor/tree/master/ContosoRazor)]   
-![Razor Column Sorting] (https://github.com/JRL97/ContosoRazor/blob/master/Images/Column%20Sorting.PNG)  
-![Filter by Name] (https://github.com/JRL97/ContosoRazor/blob/master/Images/Filter%20by%20name.PNG)  
-![Paging, Sorting and Filtering] (https://github.com/JRL97/ContosoRazor/blob/master/Images/Paging%2C%20Sorting%20and%20Filtering.PNG)  
-![Student Statistic Page] (https://github.com/JRL97/ContosoRazor/blob/master/Images/Student%20Statistic%20Page.PNG)
+![Razor Column Sorting](https://github.com/JRL97/ContosoRazor/blob/master/Images/Column%20Sorting.PNG)  
+![Filter by Name](https://github.com/JRL97/ContosoRazor/blob/master/Images/Filter%20by%20name.PNG)  
+![Paging, Sorting and Filtering](https://github.com/JRL97/ContosoRazor/blob/master/Images/Paging%2C%20Sorting%20and%20Filtering.PNG)  
+![Student Statistic Page](https://github.com/JRL97/ContosoRazor/blob/master/Images/Student%20Statistic%20Page.PNG)
 
 ## Task 5 (20 marks) – Tutorial Work
 
