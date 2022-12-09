@@ -21,11 +21,11 @@ is entered.
 
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*
+*[[INSERT A LINK TO YOUR GITHUB CODE HERE](https://github.com/JRL97/RazorCurrency/tree/master/RazorCurrency)]*
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
+![Successful Conversion](https://github.com/JRL97/ContosoRazor/blob/master/Images/LogBook%202%20Currency%20Converter.PNG) 
 
-## Question 3 (2 markS)
+## Question 3 (2 marks)
 
 Explain the difference between client-side code and server-side code.
 
