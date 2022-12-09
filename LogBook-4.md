@@ -13,7 +13,9 @@ Scaffolding is a code generation framework for ASP.NET Web applications. It is u
 Modify the Student Details page so that it shows the student details together with
 their enrolled course details on the one page/view
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOT HERE]
+[[Contoso Razor](https://github.com/JRL97/ContosoRazor/tree/master/ContosoRazor)] ![Razor Student Enrollment] (https://github.com/JRL97/ContosoRazor/blob/master/Images/Enrollment%20Data%20Displayed%20for%20Students.PNG)
+  
+[[MVC Contoso](https://github.com/JRL97/MVCContosoUniversity/tree/master/MVCContosoUniversity)] ![MVC Student Enrollment] (https://github.com/JRL97/ContosoRazor/blob/master/Images/Enrolled%20Data%20MVC.PNG)
 
 ## Question 3 (4 marks) Overposting
 
@@ -31,7 +33,11 @@ Provide evidence for the following in the form of screenshots:
 -	Paging the student results
 -	Student statistics page
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
+[[Contoso Razor](https://github.com/JRL97/ContosoRazor/tree/master/ContosoRazor)]   
+![Razor Column Sorting] (https://github.com/JRL97/ContosoRazor/blob/master/Images/Column%20Sorting.PNG)  
+![Filter by Name] (https://github.com/JRL97/ContosoRazor/blob/master/Images/Filter%20by%20name.PNG)  
+![Paging, Sorting and Filtering] (https://github.com/JRL97/ContosoRazor/blob/master/Images/Paging%2C%20Sorting%20and%20Filtering.PNG)  
+![Student Statistic Page] (https://github.com/JRL97/ContosoRazor/blob/master/Images/Student%20Statistic%20Page.PNG)
 
 ## Task 5 (20 marks) – Tutorial Work
 
@@ -44,10 +50,17 @@ Provide evidence of the following in the form of screenshots:
 
 Migrations:
 -	Database successfully dropped
--	Initial migration successfully created
+-	Initial migration successfully created  
+
+![Drop Database] (https://github.com/JRL97/ContosoRazor/blob/master/Images/MVC%20Drop%20Database2.PNG)  
+![Initial Create] (https://github.com/JRL97/ContosoRazor/blob/master/Images/MVC%20InitialCreate.PNG) 
 
 [Complex Data Models Part 5:](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/complex-data-model?view=aspnetcore-6.0&tabs=visual-studio)      
--	Demonstrate the addition of data annotations on the model
+-	Demonstrate the addition of data annotations on the model  
+  
+![Data Annotations] (https://github.com/JRL97/ContosoRazor/blob/master/Images/Data%20Annotations.PNG)   
+  
+
 -	Show that times are no longer visible on the Student listings for “Enrollment date”
 -	Show client-side validation working on the Create New Student page
 -	Successfully create and apply a new database migration
@@ -55,4 +68,4 @@ Migrations:
 -	Seed the database with new data, create a new migration and apply it using the “Drop and Re-create database” approach
 
 
-[INSERT SCREENSHOTS FOR EACH POINT ABOVE]
+
