@@ -4,7 +4,7 @@
  
 Research and explain two advantages of using Blazor over ASP.NET MVC or Razor Pages
 
-[INSERT ANSWER HERE]
+Razor is a markup language with C#, while Blazor is the framework that lets you run C# code and use the Razor view engine in the browser. An advantage of Blazor is that it allows a developer to write both client-side and server-side code all in C# without using JaveScript. Because Blazor works on a server you can use any .NET library which is compatible with .NET Standard.
 
 ## Task 2 (16 marks) – Blazor Components
 
@@ -21,7 +21,11 @@ You may use Products the same as those used in your team project.
 7. A Shopping Item Razor Component
 8. Increase/Decrease the quantities of a Shopping Cart Item
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOTS HERE]
+[[Car Blazor](https://github.com/JRL97/ExampleBlazorApp/tree/master/ExampleBlazorApp)] 
+![Blazor Item](https://github.com/JRL97/ContosoRazor/blob/master/Images/Blazor%20Item.PNG)
+![Blazor Unique Items](https://github.com/JRL97/ContosoRazor/blob/master/Images/Blazor%20Unique%20Products.PNG)
+![Blazor Shopping Cart](https://github.com/JRL97/ContosoRazor/blob/master/Images/Blazor%20Shopping%20Cart.PNG)
+![Blazor Decrease Product](https://github.com/JRL97/ContosoRazor/blob/master/Images/Blazor%20Decrease%20Product.png)
 
 The products listed must be unique to yourself
 1. Product List Screen Shot
