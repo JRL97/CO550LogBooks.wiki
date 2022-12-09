@@ -24,9 +24,9 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 Explain the difference between client-side code and server-side code.
 
-[INSERT ANSWER HERE]
+A major difference between client-side and server-side code is where the code runs. Client-side code is run on a user’s device where as server-side code is run through a server. In server-side code a user requests information from a server where the code is executed and then sent back to a client. Different scripts are more often utilised for client-side over server-side for example JavaScript. 
 
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
 
-[INSERT ANSWER HERE]
+A database in a web application is used to store and display updated information that is easily sort and filtered. It allows users to modify information on their local machines which then updates the database and provides that information to anyone with access to the database. 
