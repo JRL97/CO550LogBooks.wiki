@@ -55,13 +55,13 @@ Migrations:
 -	Database successfully dropped
 -	Initial migration successfully created  
 
-![Drop Database] (https://github.com/JRL97/ContosoRazor/blob/master/Images/MVC%20Drop%20Database2.PNG)  
-![Initial Create] (https://github.com/JRL97/ContosoRazor/blob/master/Images/MVC%20InitialCreate.PNG) 
+![Drop Database](https://github.com/JRL97/ContosoRazor/blob/master/Images/MVC%20Drop%20Database2.PNG)  
+![Initial Create](https://github.com/JRL97/ContosoRazor/blob/master/Images/MVC%20InitialCreate.PNG) 
 
 [Complex Data Models Part 5:](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/complex-data-model?view=aspnetcore-6.0&tabs=visual-studio)      
 -	Demonstrate the addition of data annotations on the model  
   
-![Data Annotations] (https://github.com/JRL97/ContosoRazor/blob/master/Images/Data%20Annotations.PNG)   
+![Data Annotations](https://github.com/JRL97/ContosoRazor/blob/master/Images/Data%20Annotations.PNG)   
   
 
 -	Show that times are no longer visible on the Student listings for “Enrollment date”
