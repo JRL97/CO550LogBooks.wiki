@@ -15,8 +15,8 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[[INSERT A LINK TO YOUR GITHUB CODE HERE](https://github.com/JRL97/RazorPagesMovie/tree/master/RazorPagesMovie)]
+![Three Films Razor Pages](https://github.com/JRL97/RazorPagesMovie/blob/master/Images/Three%20Films%20Razor%20Movies.PNG)
 
  
 ## Task 2 MVC Movies (8 Marks)
@@ -33,8 +33,8 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[[INSERT A LINK TO YOUR GITHUB CODE HERE](https://github.com/JRL97/MoviesMVC)]
+![Three Films MVC](https://github.com/JRL97/MoviesMVC/blob/master/Images/Three%20Films%20MVC%20Movies.PNG)
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
@@ -52,8 +52,9 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[[INSERT A LINK TO YOUR GITHUB CODE HERE](https://github.com/JRL97/ContosoRazor/tree/master/ContosoRazor)]
+![Razor Page Seeded Data](https://github.com/JRL97/ContosoRazor/blob/master/Images/Seeded%20Students%20Image.PNG)
+![Razor Page Seeded Data Code](https://github.com/JRL97/ContosoRazor/blob/master/Images/Seeding%20the%20database%20code%20Students.PNG)
 
 ## Task 4 MVC Contoso (10 marks)
 
@@ -71,8 +72,9 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[[INSERT A LINK TO YOUR GITHUB CODE HERE](https://github.com/JRL97/MVCContosoUniversity/tree/master/MVCContosoUniversity)]
+![MVC Seeded Data Code](https://github.com/JRL97/ContosoRazor/blob/master/Images/MVC%20Contoso%20Seeded%20Data.PNG)
+
 
 ## Question 5 (1 mark)
 
